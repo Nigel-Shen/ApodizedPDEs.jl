@@ -4,6 +4,13 @@ Spectrally accurate solvers for time-dependent PDEs on irregular 2D domains, usi
 
 ApodizedPDEs.jl places a uniform periodic Cartesian grid over the domain and fits a thin annular grid to each boundary curve. Fourier methods handle the Cartesian grid, Legendre–Fourier methods handle the annuli, and smooth Heaviside masks plus NUFFT interpolation couple the two. Boundary and interface conditions are enforced weakly.
 
+<p align="center">
+  <img src="docs/images/wave-lens.png" alt="Eight snapshots, from t = 0 to t = 2, of a wave pulse spreading, refracting and reflecting inside an ellipse" width="800">
+</p>
+
+<p align="center"><em>A Gaussian pulse in the ellipse (x/1.2)² + y² = 1 with a Dirichlet boundary.<br>
+The wave speed c² = 1 + 2e<sup>−3(x² + y²)</sup> forms a fast lens at the centre. From <code>examples/wave_demo.ipynb</code>.</em></p>
+
 ## Features
 
 - **Geometry**: any smooth closed curve given as a parametric function, with constant-speed reparameterization. Multiple curves, interior and exterior annuli, and multi-domain interface problems.
