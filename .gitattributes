@@ -1,0 +1,2 @@
+# Store notebooks without outputs (see scripts/strip_notebook_outputs.py)
+*.ipynb filter=strip-notebook-outputs

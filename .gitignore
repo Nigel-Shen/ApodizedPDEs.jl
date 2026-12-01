@@ -1,0 +1,35 @@
+# Julia
+Manifest.toml
+
+# Claude Code
+.claude/
+.codex/
+.agents/
+AGENTS.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Generated artifacts. Notebooks write to output/<notebook name>/;
+# media/ holds curated figures; build/ is for local build products.
+media/
+build/
+output/
+
+# Never commit generated figures/data next to the notebooks
+examples/**/*.pdf
+examples/**/*.png
+examples/**/*.svg
+examples/**/*.mp4
+examples/**/*.gif
+examples/**/*.csv

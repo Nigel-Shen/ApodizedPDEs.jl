@@ -1,0 +1,21 @@
+using Test
+using ApodizedPDEs
+
+include("test_boundary.jl")
+include("test_radial_basis.jl")
+include("test_classify.jl")
+include("test_annular_grid.jl")
+include("test_composite.jl")
+include("test_fourier_diff.jl")
+include("test_annular_diff.jl")
+include("test_penalty.jl")
+include("test_energy_stability.jl")
+include("test_interpolation.jl")
+include("test_smooth_step.jl")
+include("test_masking.jl")
+include("test_a2f_interpolation.jl")
+include("test_advection.jl")
+include("test_wave.jl")
+include("test_gordon.jl")
+include("test_pml.jl")
+include("test_performance_defaults.jl")
